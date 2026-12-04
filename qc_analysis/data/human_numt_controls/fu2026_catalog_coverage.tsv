@@ -1,0 +1,7 @@
+dataset	min_mt_coordinate_span_bp	n_loci	mt_length	covered_bp_circular	coverage_pct_circular	covered_bp_clipped	coverage_pct_clipped	n_end_beyond_rcrs	identity_filter	alignment_length_filter
+Fu 2026 T2T	0	918	16569	16569	100.0000	16509	99.6379	36	published_PID60	NA
+Fu 2026 T2T	50	902	16569	16569	100.0000	16509	99.6379	36	published_PID60	NA
+Fu 2026 non-reference	0	261	16569	16569	100.0000	16543	99.8431	11	published_PID60	NA
+Fu 2026 non-reference	50	182	16569	16569	100.0000	16543	99.8431	10	published_PID60	NA
+Fu 2026 pangenome	0	1179	16569	16569	100.0000	16560	99.9457	47	published_PID60	NA
+Fu 2026 pangenome	50	1084	16569	16569	100.0000	16560	99.9457	46	published_PID60	NA
